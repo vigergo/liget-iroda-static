@@ -1,0 +1,232 @@
+.liget-rental-admin-panel {
+	max-width: 1180px;
+	margin: 18px 0;
+	padding: 18px 20px;
+	border: 1px solid #dcdcde;
+	background: #fff;
+}
+
+.liget-rental-admin-panel h2 {
+	margin-top: 0;
+}
+
+.liget-rental-admin-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 18px 24px;
+}
+
+.liget-rental-admin-grid-basic {
+	max-width: 760px;
+}
+
+.liget-rental-admin-field span {
+	display: block;
+	margin-bottom: 6px;
+	font-weight: 600;
+}
+
+.liget-rental-admin-field input,
+.liget-rental-admin-field textarea,
+.liget-rental-admin-field select {
+	display: block;
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.liget-rental-admin-field small {
+	display: block;
+	margin-top: 4px;
+	color: #646970;
+}
+
+.liget-rental-required {
+	color: #b32d2e;
+	font-style: normal;
+}
+
+.liget-rental-admin-field-wide {
+	display: block;
+	max-width: 900px;
+	margin: 18px 0 16px;
+}
+
+.liget-rental-admin-subpanel {
+	max-width: 900px;
+	margin: 24px 0;
+	padding: 16px;
+	border: 1px solid #dcdcde;
+	background: #f6f7f7;
+}
+
+.liget-rental-admin-subpanel h3 {
+	margin: 0 0 8px;
+}
+
+.liget-rental-checkbox-list {
+	display: grid;
+	gap: 8px;
+	padding: 10px;
+	border: 1px solid #dcdcde;
+	background: #f6f7f7;
+}
+
+.liget-rental-checkbox-list label {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+	margin: 0;
+}
+
+.liget-rental-checkbox-list input {
+	width: auto;
+}
+
+.liget-rental-checkbox-list span {
+	margin: 0;
+	font-weight: 400;
+}
+
+.liget-rental-generated-title {
+	max-width: 760px;
+	margin: 18px 0;
+	padding: 14px 16px;
+	border: 1px solid #dcdcde;
+	background: #f6f7f7;
+}
+
+.liget-rental-generated-title span {
+	display: block;
+	margin-bottom: 6px;
+	font-weight: 600;
+}
+
+.liget-rental-generated-title-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px 14px;
+	align-items: center;
+}
+
+.liget-rental-generated-title strong {
+	display: block;
+	font-size: 18px;
+}
+
+.liget-rental-generated-title em {
+	display: none;
+	padding: 3px 8px;
+	border: 1px solid #dcdcde;
+	background: #fff;
+	color: #50575e;
+	font-style: normal;
+}
+
+.liget-rental-generated-title em:not(:empty) {
+	display: inline-flex;
+}
+
+.liget-rental-number-wrap {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(92px, max-content);
+	gap: 10px;
+	align-items: center;
+}
+
+.liget-rental-number-output {
+	display: inline-flex;
+	min-height: 30px;
+	align-items: center;
+	justify-content: center;
+	padding: 0 10px;
+	border: 1px solid #dcdcde;
+	background: #f6f7f7;
+	color: #1d2327;
+	font-weight: 600;
+}
+
+.liget-rental-utility-admin {
+	display: grid;
+	gap: 12px;
+	margin-top: 14px;
+}
+
+.liget-rental-utility-row {
+	display: grid;
+	grid-template-columns: minmax(180px, 0.8fr) minmax(190px, 0.7fr) minmax(220px, 1fr);
+	gap: 12px;
+	align-items: center;
+}
+
+.liget-rental-utility-label {
+	font-weight: 600;
+}
+
+.liget-rental-utility-amount {
+	display: none;
+}
+
+.liget-rental-utility-amount.is-visible {
+	display: grid;
+}
+
+.liget-rental-media-field {
+	margin: 0 0 24px;
+	padding: 16px;
+	border: 1px solid #dcdcde;
+	background: #fff;
+}
+
+.liget-rental-media-field h3 {
+	margin-top: 0;
+}
+
+.liget-rental-media-preview {
+	display: flex;
+	min-height: 74px;
+	flex-wrap: wrap;
+	gap: 10px;
+	align-items: center;
+	padding: 10px;
+	border: 1px dashed #b6b6b6;
+	background: #f6f7f7;
+}
+
+.liget-rental-media-thumb {
+	display: inline-grid;
+	width: 72px;
+	height: 72px;
+	place-items: center;
+	overflow: hidden;
+	border: 1px solid #dcdcde;
+	background: #fff;
+}
+
+.liget-rental-media-thumb img {
+	width: auto;
+	height: auto;
+	max-width: 72px;
+	max-height: 72px;
+}
+
+.liget-rental-empty-media {
+	color: #646970;
+}
+
+@media (max-width: 782px) {
+	.liget-rental-admin-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.liget-rental-number-wrap {
+		grid-template-columns: 1fr;
+	}
+
+	.liget-rental-utility-row {
+		grid-template-columns: 1fr;
+	}
+
+	.liget-rental-number-output {
+		justify-content: flex-start;
+	}
+}

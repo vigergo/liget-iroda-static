@@ -1,0 +1,157 @@
+/*
+ * Link styles
+ * https://github.com/WordPress/gutenberg/issues/42319
+ */
+a {
+	text-decoration-thickness: 1px !important;
+	text-underline-offset: .1em;
+}
+
+.editor-styles-wrapper .liget-button:not(.wp-block-button),
+.editor-styles-wrapper .wp-block-button.liget-button > .wp-block-button__link {
+	display: inline-flex;
+	box-sizing: border-box;
+	align-items: center;
+	justify-content: center;
+	gap: 12px;
+	min-height: 44px;
+	min-width: 0;
+	width: auto;
+	border: 1px solid var(--liget-button-border-color, var(--liget-dark));
+	border-radius: 0;
+	background: var(--liget-button-background, var(--liget-dark));
+	color: var(--liget-button-color, var(--liget-white));
+	padding: 10px 24px;
+	font-family: "Inter", Arial, sans-serif;
+	font-size: 12px;
+	font-weight: 500;
+	line-height: 1;
+	letter-spacing: .08em;
+	text-decoration: none;
+	text-transform: uppercase;
+}
+
+.editor-styles-wrapper .wp-block-button.liget-button {
+	display: inline-block;
+	min-width: 0;
+	min-height: 0;
+	border: 0;
+	background: transparent;
+	padding: 0;
+}
+
+.editor-styles-wrapper .liget-button-secondary:not(.wp-block-button),
+.editor-styles-wrapper .wp-block-button.liget-button-secondary > .wp-block-button__link {
+	border-color: var(--liget-button-border-color, var(--liget-dark));
+	background: transparent;
+	color: var(--liget-button-background, var(--liget-dark));
+}
+
+.editor-styles-wrapper .wp-block-button.liget-button .wp-block-button__link:hover,
+.editor-styles-wrapper .wp-block-button.liget-button .wp-block-button__link:focus {
+	text-decoration: none;
+}
+
+.editor-styles-wrapper .liget-content-row {
+	position: relative;
+	display: grid;
+	width: min(100%, var(--liget-layout-max, 1400px));
+	margin-right: auto;
+	margin-left: auto;
+	padding: 48px 0;
+	grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
+	align-items: center;
+	gap: clamp(28px, 5vw, 72px);
+}
+
+.editor-styles-wrapper .liget-content-row + .liget-content-row {
+	padding-top: 48px;
+}
+
+.editor-styles-wrapper .liget-content-row + .liget-content-row::before {
+	position: absolute;
+	top: 0;
+	right: 0;
+	left: 0;
+	height: 1px;
+	background: linear-gradient(90deg, transparent 0%, rgba(21, 58, 97, .22) 18%, rgba(21, 58, 97, .5) 50%, rgba(21, 58, 97, .22) 82%, transparent 100%);
+	content: "";
+}
+
+.editor-styles-wrapper .liget-content-row + .liget-content-row::after {
+	position: absolute;
+	top: -3px;
+	left: 50%;
+	width: 7px;
+	height: 7px;
+	border: 1px solid rgba(21, 58, 97, .48);
+	background: var(--liget-section, #fff);
+	content: "";
+	transform: translateX(-50%) rotate(45deg);
+}
+
+.editor-styles-wrapper .liget-content-row--reverse .liget-content-text {
+	order: 2;
+}
+
+.editor-styles-wrapper .liget-content-row--reverse .liget-content-media {
+	order: 1;
+}
+
+.editor-styles-wrapper .liget-content-text {
+	max-width: 520px;
+}
+
+.editor-styles-wrapper .liget-content-text > :first-child {
+	margin-top: 0;
+}
+
+.editor-styles-wrapper .liget-content-text > :last-child {
+	margin-bottom: 0;
+}
+
+.editor-styles-wrapper .liget-content-text h2,
+.editor-styles-wrapper .liget-content-text h3 {
+	margin: 0 0 20px;
+	color: var(--liget-dark);
+	font-family: "Cormorant Garamond", Georgia, serif;
+	font-weight: 500;
+	line-height: 1.08;
+}
+
+.editor-styles-wrapper .liget-content-text h2 {
+	font-size: clamp(34px, 4vw, 48px);
+}
+
+.editor-styles-wrapper .liget-content-text h3 {
+	font-size: clamp(28px, 3vw, 38px);
+}
+
+.editor-styles-wrapper .liget-content-text p {
+	margin: 0 0 18px;
+	color: var(--liget-text);
+	font-size: 16px;
+	line-height: 1.8;
+}
+
+.editor-styles-wrapper .liget-content-media figure,
+.editor-styles-wrapper .liget-content-media .wp-block-image {
+	margin: 0;
+}
+
+.editor-styles-wrapper .liget-content-media img {
+	width: 100%;
+	min-height: 300px;
+	object-fit: cover;
+}
+
+@media (max-width: 782px) {
+	.editor-styles-wrapper .liget-content-row {
+		grid-template-columns: 1fr;
+	}
+
+	.editor-styles-wrapper .liget-content-row--reverse .liget-content-text,
+	.editor-styles-wrapper .liget-content-row--reverse .liget-content-media {
+		order: initial;
+	}
+}
